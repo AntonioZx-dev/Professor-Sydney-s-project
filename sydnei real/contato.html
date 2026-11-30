@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fale Conosco • PHANTA RHEI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>PHANTA RHEI</h1>
+    <h2>O fluxo de ideias mora aqui.</h2>
+
+    <form action="buscar.html" method="get" class="BB">
+      <input type="search" name="q" placeholder="Buscar..." required>
+      <button type="submit"><ion-icon name="search"></ion-icon></button>
+    </form>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">home</a></li>
+      <li><a href="galeria.html">galeria</a></li>
+      <li><a href="sobremim.html">sobre nós</a></li>
+      <li><a href="contato.html">contato</a></li>
+    </ul>
+  </nav>
+
+  <main class="contato-main">
+    <section class="intro-contato">
+      <h2>Fale Conosco</h2>
+      <p>
+        Aqui o diálogo também é arte.  
+        Compartilhe sua voz, ideias e sentimentos:  
+        cada mensagem é um traço no quadro do <span class="destaque">PHANTA RHEI</span>.
+      </p>
+    </section>
+
+    <section class="form-contato">
+      <form action="enviar.php" method="post">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required placeholder="Digite seu e-mail">
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="6" required placeholder="Escreva sua mensagem..."></textarea>
+
+        <button type="submit"><ion-icon name="send"></ion-icon> Enviar</button>
+      </form>
+    </section>
+       <div class=" box-especial">
+                <a href="compras.html" class="banner-link">
+                    <div class="img-container">
+                        <img src="imagens/milistee.png" alt="moda" class="banner1">
+                       
+  </main>
+
+  <footer class="fott">
+    <p>PHANTA RHEI • o fluxo nunca para.</p>
+    <hr class="TT">
+    <p>&copy; 2025 Todos os direitos reservados.</p>
+        <hr class="TT"></p>
+  </footer>
+
+</body>
+</html>
